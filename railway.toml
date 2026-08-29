@@ -1,0 +1,11 @@
+[build]
+builder = "dockerfile"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+# Один запрос = один рендер Chromium. Больше реплик, а не больше памяти
+# на одну: рендер не параллелится внутри процесса.
+numReplicas = 1
+restartPolicyType = "on_failure"
+healthcheckPath = "/health"
+healthcheckTimeout = 30
