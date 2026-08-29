@@ -1,4 +1,4 @@
-# ms-pdf — HTML → PDF
+# kit-ms-pdf — HTML → PDF
 
 Обёртка над [Gotenberg](https://gotenberg.dev). **Своего кода нет вообще** —
 только `Dockerfile` с закреплённой версией и параметрами запуска.
